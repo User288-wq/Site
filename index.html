@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Love Nature - Tailwind</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="font-sans">
+
+<!-- HERO -->
+<section class="relative h-screen bg-cover bg-center"
+  style="background-image:url('https://images.unsplash.com/photo-1501785888041-af3ef285b470');">
+
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black/30"></div>
+
+  <!-- NAVBAR -->
+  <nav class="absolute top-0 left-0 w-full z-20">
+    <div class="max-w-7xl mx-auto px-6 py-6 flex justify-between items-center text-white">
+
+      <!-- Logo -->
+      <div class="flex items-center gap-2 font-bold text-xl">
+        <span class="border-2 border-white rounded-full px-3 py-1">N</span>
+      </div>
+
+      <!-- Menu -->
+      <ul class="hidden md:flex gap-8">
+        <li><a href="#home" class="hover:text-yellow-400">Home</a></li>
+        <li><a href="#about" class="hover:text-yellow-400">About</a></li>
+        <li><a href="#services" class="hover:text-yellow-400">Services</a></li>
+        <li><a href="#contact" class="hover:text-yellow-400">Contact</a></li>
+      </ul>
+
+      <!-- Phone -->
+      <a href="#" class="border border-white px-4 py-2 rounded hover:bg-white hover:text-black transition">
+        202-555-0188
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO CONTENT -->
+  <div class="relative z-10 flex items-center justify-center h-full text-center text-white px-4">
+    <div>
+      <p class="text-xl mb-4">we all love</p>
+      <h1 class="text-5xl md:text-7xl font-bold mb-6">nature</h1>
+      <p class="max-w-xl mx-auto mb-8 text-lg">
+        Look deep into nature, and you will understand everything better.
+      </p>
+      <button class="bg-yellow-400 text-black px-8 py-3 rounded font-semibold hover:bg-yellow-300 transition">
+        Get Started
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-semibold text-green-700">Our Services</h2>
+      <div class="w-16 h-1 bg-yellow-400 mx-auto mt-4"></div>
+    </div>
+
+    <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-3">
+
+      <div>
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+          class="rounded-lg mb-6 w-full h-[420px] object-cover" />
+        <h3 class="text-xl font-semibold text-green-700 mb-3">Web Design</h3>
+        <p class="text-gray-600">
+          Focus on how you can help and benefit your user.
+        </p>
+      </div>
+
+      <div>
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+          class="rounded-lg mb-6 w-full h-[420px] object-cover" />
+        <h3 class="text-xl font-semibold text-green-700 mb-3">Graphic Design</h3>
+        <p class="text-gray-600">
+          Focus on how you can help and benefit your user.
+        </p>
+      </div>
+
+      <div>
+        <img src="https://images.unsplash.com/photo-1508261303786-49f3f8e19f4d"
+          class="rounded-lg mb-6 w-full h-[420px] object-cover" />
+        <h3 class="text-xl font-semibold text-green-700 mb-3">Content Creation</h3>
+        <p class="text-gray-600">
+          Focus on how you can help and benefit your user.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="py-32 bg-[#f7f9f4] text-center px-6">
+  <div class="max-w-4xl mx-auto">
+
+    <p class="text-3xl md:text-4xl text-green-700 font-serif leading-relaxed">
+      “Original and with an innate understanding of their customer’s needs,
+      the team at Love Nature are always a pleasure to work with.”
+    </p>
+
+    <div class="mt-10 flex flex-col items-center">
+      <img src="https://randomuser.me/api/portraits/women/44.jpg"
+        class="w-16 h-16 rounded-full mb-3" />
+      <p class="text-green-700 font-medium">Jane Miller</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-32 bg-white">
+  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+
+    <div>
+      <p class="uppercase tracking-widest text-sm text-gray-500 mb-4">About Us</p>
+      <h2 class="text-4xl md:text-5xl font-serif text-green-700 mb-8">
+        Tell website visitors who you are and why they should choose your business.
+      </h2>
+      <p class="text-gray-600 mb-10 max-w-lg">
+        Because when a visitor first lands on your website, you’re a stranger to them.
+        They have to get to know you.
+      </p>
+      <a href="#"
+        class="inline-block border border-green-700 text-green-700 px-8 py-3 rounded
+        hover:bg-green-700 hover:text-white transition">
+        Find Out More
+      </a>
+    </div>
+
+    <div class="flex justify-center lg:justify-end">
+      <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6"
+        class="rounded-lg max-w-md w-full object-cover" />
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="contact"
+  class="relative h-[70vh] bg-cover bg-center flex items-center justify-center text-center"
+  style="background-image:url('https://images.unsplash.com/photo-1500534314209-a25ddb2bd429');">
+
+  <div class="absolute inset-0 bg-white/70"></div>
+
+  <div class="relative z-10 max-w-3xl px-6">
+    <h2 class="text-4xl md:text-5xl font-semibold text-green-700 mb-6">
+      QUESTIONS?
+    </h2>
+    <p class="text-lg text-gray-700 mb-10">
+      Whether you’re curious about features or a free trial,
+      we’re here to answer your questions.
+    </p>
+    <a href="#"
+      class="bg-yellow-400 px-10 py-4 rounded font-medium hover:bg-yellow-300 transition">
+      Let's Talk Now
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-white py-10 border-t">
+  <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row
+    items-center justify-between gap-6 text-green-700">
+
+    <div class="flex gap-6 text-sm">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <div class="font-semibold">
+      <span class="border-2 border-green-700 rounded-full px-3 py-1">N</span>
+    </div>
+
+    <p class="text-sm">Love Nature by Tyler Moore</p>
+  </div>
+</footer>
+
+</body>
+</html>
